@@ -1,0 +1,81 @@
+{
+ "warnings": [],
+ "heard_on_the_hill": [
+  {
+   "tag": "House, November 30",
+   "headline": "Huang to be questioned by two House committees",
+   "body": "House Foreign Affairs and the Select Committee on the CCP issued a media advisory that Nvidia CEO Jensen Huang will appear before them, and The Hill reports the top Republican and Democrat on each will question him in a closed-door briefing on Tuesday, with House Intelligence Committee leaders no longer attending. House Minority Leader Hakeem Jeffries (D-N.Y.) accused Republicans of trying to \"bury\" the truth about the Huang spy scandal by interviewing Huang behind closed doors.",
+   "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+   "iso": "2026-11-30"
+  },
+  {
+   "tag": "Senate, November 24",
+   "headline": "Five senators issue statement on Huang reinstatement",
+   "body": "Senators Coons, Warren, Wyden, Reed and Cantwell issued a joint statement on November 24 on Nvidia's decision to reinstate Jensen Huang as CEO, posted by the Senate Banking and Senate Commerce committees.",
+   "url": "https://www.banking.senate.gov/newsroom/minority/joint-statement-from-senators-coons-warren-wyden-reed-cantwell-on-nvidia-decision-to-reinstate-jensen-huang-as-ceo",
+   "iso": "2026-11-24"
+  },
+  {
+   "tag": "House, November 29",
+   "headline": "McCaul calls Trump's Huang move a security risk",
+   "body": "Rep. Michael McCaul (R-Texas) said on November 29 that President Trump's intervention to reinstate Jensen Huang as Nvidia CEO posed a \"national security risk\" and predicted \"strong, bipartisan support\" for investigating Huang, The Hill reports. The New York Times reported that Trump's support for Huang's reinstatement has provoked China hawks in both parties.",
+   "url": "https://www.washingtonpost.com/politics/2026/11/25/backing-jensen-huang-trump-delivers-setback-china-hawks/",
+   "iso": "2026-11-25"
+  },
+  {
+   "tag": "Congress, November 26",
+   "headline": "Teamsters press Congress to pass Chinese car ban",
+   "body": "The Teamsters union pressed U.S. lawmakers to move swiftly on legislation banning Chinese-made vehicles, Reuters reports. POLITICO reported on November 26 that the China car ban is at the \"one yard line\" in Congress.",
+   "url": "https://www.reuters.com/business/autos-transportation/teamsters-urge-us-lawmakers-quickly-pass-chinese-car-ban-2026-11-24/",
+   "iso": "2026-11-24"
+  },
+  {
+   "tag": "Congress, November 26",
+   "headline": "Officials brief Hill staff on Huang affair",
+   "body": "U.S. officials briefed congressional staff that they have found no evidence China's Ministry of State Security directed Huang Le to pursue her relationship with Nvidia CEO Jensen Huang, the Wall Street Journal reports.",
+   "url": "https://www.wsj.com/politics/national-security/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-00228bb7",
+   "iso": "2026-11-26"
+  }
+ ],
+ "csis_impact": {
+  "research": [
+   {
+    "lead": "Emma Y. Liu, Edgard D. Kagan",
+    "title": "Taiwan’s 2026 Nine-in-One Elections: Things to Watch",
+    "line": "Argues the November 28 local elections will offer an early read on party momentum and leadership dynamics ahead of 2028.",
+    "url": "https://www.csis.org/analysis/taiwans-2026-nine-one-elections-things-watch",
+    "iso": "2026-11-25"
+   },
+   {
+    "lead": "CSIS",
+    "title": "How Repression in China Shaped Syria’s Civil War",
+    "line": "Discusses Uyghur fighters in Syria's civil war with Emily Feng.",
+    "url": "https://www.csis.org/podcasts/pekingology/how-repression-china-shaped-syrias-civil-war",
+    "iso": "2026-11-24"
+   },
+   {
+    "lead": "CSIS",
+    "title": "Taiwan and the Pacific",
+    "line": "Discusses U.S.-Taiwan-Australia trilateral partnership, cross-Strait deterrence and opportunities for Taiwan to play a more active role in regional affairs.",
+    "url": "https://www.csis.org/events/taiwan-and-pacific",
+    "iso": "2026-11-25"
+   },
+   {
+    "lead": "Jiya Singh",
+    "title": "LACk of Control: The Galwan Valley Clash and the Need for Clear Crisis Communication in South Asia",
+    "line": "Argues India and China ought to adopt a hotline mechanism like the India-Pakistan DGMO channel to better manage tensions along their disputed border.",
+    "url": "https://nuclearnetwork.csis.org/lack-of-control-the-galwan-valley-clash-and-the-need-for-clear-crisis-communication-in-south-asia/",
+    "iso": "2026-11-30"
+   }
+  ],
+  "engagements": []
+ },
+ "talk_around_town": [],
+ "hill_docket": {
+  "hearings": [],
+  "bills": []
+ },
+ "qa": [
+  "Talk Around Town: APPROVALS_SHEET_URL not set."
+ ]
+}
