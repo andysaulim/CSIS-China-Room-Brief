@@ -1,0 +1,111 @@
+{
+ "warnings": [],
+ "heard_on_the_hill": [
+  {
+   "tag": "Senate, December 3",
+   "headline": "Senate Banking questions Huang on chip flows to China",
+   "body": "Nvidia CEO Jensen Huang testified December 3 at the Senate Banking Committee hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" and senators said they want to see Nvidia's internal investigation of his conduct. CNBC reported that Sen. Jim Banks said Nvidia's general counsel told lawmakers of a secret agreement with Beijing not to onshore critical technology as a condition of the Mellanox acquisition, and that Huang confirmed Nvidia barred Megaspeed from further chip purchases.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWRuZkI1RlVNemtZTjRRcnBWQ3llWnJMWWVUc1dQNU42OEE3SjA1QjlGUWs5MW1lSVBhdnM0Z3pVWGdQOUhNdmxwVnFqSi1NQWJKeXRWVlViUTRLZ2w4Sk1kR1lkdXNzOFRNSGVMb3JsbTVCVTNkSm5leXR4QTB2UWU5dlhpOEZvaE5BQ0g1aWU2dmN0SGRwY1phRTNKeUJzZjhRczh3NA?oc=5",
+   "iso": "2026-12-03"
+  },
+  {
+   "tag": "House, December 2",
+   "headline": "House Foreign Affairs releases Huang, Teter transcripts",
+   "body": "Chairmen Mast and Moolenaar released the complete transcript of Nvidia CEO Jensen Huang's transcribed interview with the House Foreign Affairs Committee on December 4, and of General Counsel Tim Teter's on December 7. The FT reported Huang told the House Foreign Affairs and China Select Committees that Nvidia chips had been diverted to China despite export controls, reversing earlier denials, though Huang publicly disputed that characterization, AFP reported.",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaUxyWFZnVW1zeVhobVJWNkNERjNUbkk0V3ZwTTlDWkZlTFR4UlZXbXpTNVlGbFpJT3dfTzc0OFJkX2JUeUVoRFN1WTBzWTJ5TkdIRlBzLXpTXzFfUVBaZlF2QUlVU2duY3ZINWt3SzBXcll4Umh2akQzMm5KSnNTMDJFOGRnN1JEZXBRTllEeXZ3a3IwOUR4ZjI5TXNBbE5kcGl2WGpEVnhUM2dWRmtJWEdKbDlva0QyS05Lb3dzLVByMV9adWdZRTZuSTA5X2p5ekx2eVZ2a2hHSlQ2UjVyQWRwUTg3NEdX?oc=5",
+   "iso": "2026-12-02"
+  },
+  {
+   "tag": "House, December 4",
+   "headline": "Huang set for classified House Intelligence hearing",
+   "body": "Crawford requested on December 2 that Nvidia's Jensen Huang appear for a classified hearing before the House Intelligence Committee, which said on December 4 that Huang is set to appear on December 10.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVzhabXZkWnQwRk1CSUpSYngxeU8yNFh6cDlJT1dnSFYwN1dGRkk4a3BXVi1yVWNlVElld2dMOU1jX05QM3ZGbGc5cGdFelRGU0o2SU5vUlJRWG5waHpZV0xkSFUxUWdmN1FzZ2pscXBfT3AwMnlmRnFEX1dfeUZSWnlhYzl4WTBNM3hVZUp5TkRFM3F1VlRndzBpUjFxUEs0YzdSbk9pNUlMN3VqbHYxM3JyZk5YcjlzR1cwejBEUF9RUUJjYVVrSU5tN2tqNnVnemdPMlhGQ3pBTzNJ?oc=5",
+   "iso": "2026-12-04"
+  },
+  {
+   "tag": "House, December 4",
+   "headline": "Lawmakers near deal to bar Chinese cars through 2042",
+   "body": "The WSJ reported December 4 that lawmakers are nearing a deal to bar Chinese vehicles from the U.S. market through 2042. Reuters reported the House plans a vote next week on legislation that would bar Chinese automakers from the U.S. market entirely, and that Mercedes-Benz and the UAW back the revised legislation.",
+   "url": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046",
+   "iso": "2026-12-04"
+  },
+  {
+   "tag": "Senate, December 3",
+   "headline": "Senate Intelligence to hold China-linked crime hearing",
+   "body": "The Senate Intelligence Committee announced December 3 an open hearing, \"How China-linked Transnational Criminal Organizations Threaten the American People,\" which Congress.gov lists for December 9.",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS2Y4UThHWVBaTnI2ejd6SWN6b0NTbFY3U2xLT2pqVG1uVjQtUy1HUXhWcktiZzNSNkxqdGlwZGl5RjJ2ZG8tMHk5dDJMcERiVGRGQldiNGN3NzU5bEZJcEE4dnVnelZ1aEZTcXN1SlRldHNxT1VJRnVRRE5ydFBjTk9ucmdIWXN5LXgxR2RKQ3pWRHpZd3lvMDQ5RmM3X0ViY2lnNVptNGFhUnN1MlNFVlM2ekpTc3JFaW13SndyVk93TWdzWG84b052cU5kZG5pV0l6N1o4ZjNTb2c?oc=5",
+   "iso": "2026-12-03"
+  }
+ ],
+ "csis_impact": {
+  "research": [
+   {
+    "lead": "CSIS",
+    "title": "Balancing National Security and Biopharmaceutical Innovation Under the COINS Act",
+    "line": "Finds Treasury's proposed outbound investment restrictions could affect conventional drug development and international research partnerships; argues targeted safeguards can protect U.S. security interests.",
+    "url": "https://www.csis.org/blogs/economic-security-and-technology-blog/balancing-national-security-and-biopharmaceutical",
+    "iso": "2026-12-07"
+   },
+   {
+    "lead": "Sydney Seiler",
+    "title": "Kim Jong-un’s State Visit: China and North Korea, Together Again?",
+    "line": "Finds neither Beijing's nor Pyongyang's readout of Kim's visit mentioned the nuclear issue and weighs how the United States should respond.",
+    "url": "https://www.csis.org/analysis/kim-jong-uns-state-visit-china-and-north-korea-together-again",
+    "iso": "2026-12-02"
+   },
+   {
+    "lead": "Bonny Lin, Henrietta Levin, Truly Tinsley, Emma Y. Liu",
+    "title": "Taiwan Votes: Reading the 2026 Taiwan Local Elections",
+    "line": "Finds the local elections brought gains for the president's party and dampened opposition prospects, with implications for relations with the United States and China.",
+    "url": "https://www.csis.org/analysis/taiwan-votes-reading-2026-taiwan-local-elections",
+    "iso": "2026-12-02"
+   },
+   {
+    "lead": "CSIS",
+    "title": "Why China's Military Is Weaker Than It Looks",
+    "line": "Assesses the operational weaknesses of the Chinese People's Liberation Army with Eric Heginbotham, co-director of MIT's Wargaming Lab.",
+    "url": "https://www.csis.org/podcasts/last-line-defense/why-chinas-military-weaker-it-looks",
+    "iso": "2026-12-02"
+   },
+   {
+    "lead": "CSIS",
+    "title": "Korea-China Encounters in the Yellow Sea are Up",
+    "line": "Finds at least 39 Chinese-South Korean vessel interactions in the PMZ from March to November, 34 involving South Korean visits to Beijing's planned aquaculture zone.",
+    "url": "https://amti.csis.org/korea-china-encounters-in-the-yellow-sea-are-up/",
+    "iso": "2026-12-07"
+   }
+  ],
+  "engagements": []
+ },
+ "talk_around_town": [],
+ "hill_docket": {
+  "hearings": [
+   {
+    "date": "2026-12-09",
+    "chamber": "Senate",
+    "committee": "Senate Intelligence (Select)",
+    "title": "Hearings to examine how China-linked transnational criminal organizations affect the American people.",
+    "type": "Open Hearing",
+    "status": "Scheduled",
+    "url": "https://www.congress.gov/event/119th-congress/senate-event/338918"
+   },
+   {
+    "date": "2026-12-10",
+    "chamber": "House",
+    "committee": "House Foreign Affairs East Asia and Pacific Subcommittee",
+    "title": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals",
+    "type": "Hearing",
+    "status": "Rescheduled",
+    "url": "https://www.congress.gov/event/119th-congress/house-event/119606"
+   }
+  ],
+  "bills": []
+ },
+ "qa": [
+  "Talk Around Town: APPROVALS_SHEET_URL not set.",
+  "Google News redirect instead of the publisher link: \"Senate Banking questions Huang on chip flows to China\".",
+  "Google News redirect instead of the publisher link: \"House Foreign Affairs releases Huang, Teter transcripts\".",
+  "Google News redirect instead of the publisher link: \"Huang set for classified House Intelligence hearing\".",
+  "Google News redirect instead of the publisher link: \"Senate Intelligence to hold China-linked crime hearing\"."
+ ]
+}
